@@ -21,14 +21,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<div align="center">
-
-  <a href="">[![GitHub followers](https://img.shields.io/github/followers/caganert?style=social)](https://github.com/caganert?tab=followers)</a>
-  <a href="">![GitHub stars](https://img.shields.io/github/stars/caganert?style=social)</a>
-  <a href="">[![Github visitors](https://visitor-badge.glitch.me/badge?page_id=caganert.visitor-badge)](https://GitHub.com/caganert/StrapDown.js/stargazers/)</a>
-
-</div>
-
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=40&center=true&vCenter=true&width=1000&height=100&lines=HELLO+I+AM+ÇAĞAN.;I+AM+A+SOFTWARE+DEVELOPER+EAGER+TO+LEARN.;WELCOME+TO+VISIT+MY+PROFILE.)](https://git.io/typing-svg)
@@ -42,15 +34,4 @@ Here are some ideas to get you started:
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></img>
 </div>
 
-<h2>Stats</h2>
-
-[![Çağan's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caganert&theme=github_dark&hide=python&layout=compact&show_icons=true)](https://github.com/caganert/github-readme-stats)
-
-![Çağan's GitHub stats](https://github-readme-stats.vercel.app/api?username=caganert&show_icons=true&theme=github_dark)
-
-
-<div align="center">
-   <img alt="caganert's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=caganert&bg_color=1c292E&color=a7e729&line=e729c7&point=FFFFFF&hide_border=true">
- 
-  </a></div>
 
